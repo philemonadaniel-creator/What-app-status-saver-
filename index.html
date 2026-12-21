@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Status Saver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🟢 Status Saver</h1>
+        <p>Save your favourite photos and videos</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome!</h2>
+            <p>Select a photo or video you have permission to save.</p>
+
+            <label for="mediaInput" class="upload-btn">
+                + Select Media
+            </label>
+
+            <input type="file" id="mediaInput"
+                   accept="image/*,video/*" multiple>
+        </section>
+
+        <h2 class="section-title">Your Media</h2>
+
+        <div id="gallery" class="gallery">
+            <p class="empty">No media selected yet.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ Status Saver</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
